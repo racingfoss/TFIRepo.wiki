@@ -1,3 +1,3 @@
-WIKI
+# WIKI
 
-[ConfigSections](ConfigSections)
+Como utilizar web.config dentro de capas: [ConfigSections](ConfigSections)
