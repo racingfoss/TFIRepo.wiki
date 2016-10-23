@@ -1,3 +1,3 @@
 WIKI
 
-ConfigSections[]
+[ConfigSections](ConfigSections)
